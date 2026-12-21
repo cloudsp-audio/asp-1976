@@ -70,7 +70,7 @@ How to read these honestly:
 
 Each graph is explained in the [user manual](plugins/devices/1976/manual/manual.md#10-how-it-measures).
 
-Version: 1.1.0. User manual: [manual.md](plugins/devices/1976/manual/manual.md).
+Version: 1.0.0. User manual: [manual.md](plugins/devices/1976/manual/manual.md).
 
 ## Formats and platforms
 
