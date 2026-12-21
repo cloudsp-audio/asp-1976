@@ -27,10 +27,10 @@ A FET limiting amplifier, as a free audio plugin (VST3 and CLAP).
 ## How it was made
 
 - The order of the stages follows the published circuit of this kind of limiter.
-- How it compresses (curves, times and the marks on the knobs) is not calculated part by part. We
-  fitted it to measurements of another software model of the same kind of unit.
-- No real hardware was measured, so we do not claim how close it is to any particular unit. Old
-  units also differ from each other.
+- The model is built from the original hardware: its circuit and published measurements of real
+  units. How it compresses (curves, times and the marks on the knobs) was also fitted to
+  UADx 1176 FET Compressor 1.0.8, our main reference beside the hardware data.
+- We do not claim how close it is to any particular unit. Old units also differ from each other.
 
 ## How it measures
 
@@ -62,7 +62,7 @@ We measured ASP 1976 in our own lab at 48 kHz, at the plugin's start values unle
 
 How to read these honestly:
 
-- The other plugins in the graphs are UADx 1176 FET Compressor 1.0.8, Relic RF-76 COMP 0.5.5 and Analog Obsession FETish 6.0.0. No real hardware was measured, so the graphs show how the plugins differ, not which one is closest to any real unit.
+- The other plugins in the graphs are UADx 1176 FET Compressor 1.0.8, Relic RF-76 COMP 0.5.5 and Analog Obsession FETish 6.0.0. The graphs show plugins only, so they show how the plugins differ, not which one is closest to any real unit. Our model itself is built from the hardware's circuit and published measurements of real units, with UADx 1176 FET Compressor 1.0.8 as a main reference beside them.
 - While developing ASP we used UADx 1176 FET Compressor as our reference, so those two lying close is by design.
 - UADx 1176 FET Compressor, Relic RF-76 COMP and Analog Obsession FETish are trademarks of their respective owners. They are named only to say what was measured; their owners have not endorsed or reviewed this plugin.
 - Old hardware units also differ from each other.

@@ -817,8 +817,9 @@ Times, with a 10 kHz tone loud for one second, ratio 4:
 | Attack (time to reach 63% of the reduction) | about 1.6 ms | about 0.85 ms | about 0.12 ms |
 | Release (time until 37% of the reduction is left) | about 870 ms | about 710 ms | about 140 ms |
 
-- **No real hardware was measured.** These numbers and graphs describe the plugin alone, and the three
-  other plugins named above next to it. They do not show how close it is to any particular unit.
+- **The model is built from the original hardware:** its circuit and published measurements of real
+  units, with UADx 1176 FET Compressor 1.0.8 as a main reference beside them. These numbers and graphs describe the
+  plugin and the three other plugins named above next to it. They do not show how close it is to any particular unit.
 - The times depend on the sound: how loud it is, how long it lasts, and its pitch. After longer
   loud parts the release of the single buttons gets longer.
 - Frequency response is flat: from 20 Hz to 20 kHz the plugin stays within 0.1 dB of its level at
