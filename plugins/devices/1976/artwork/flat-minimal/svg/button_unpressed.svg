@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 320 320" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g transform="matrix(1.108513,0,0,1.033324,-19.481129,-27.652411)">
+        <rect x="132.718" y="123.022" width="58.388" height="117.158" style="fill:rgb(46,46,51);"/>
+        <path d="M193.361,242.599L130.462,242.599L130.462,120.603L193.361,120.603L193.361,242.599ZM191.105,123.022L132.718,123.022L132.718,240.18L191.105,240.18L191.105,123.022Z" style="fill:rgb(8,8,9);"/>
+    </g>
+    <g transform="matrix(1.108513,0,0,1.033324,-19.481129,-27.652411)">
+        <path d="M191.105,123.022L191.105,240.18L132.718,240.18L132.718,123.022L191.105,123.022ZM189.226,125.038L134.597,125.038L134.597,238.164L189.226,238.164L189.226,125.038Z" style="fill:rgb(151,158,165);fill-opacity:0.06;"/>
+    </g>
+    <g transform="matrix(1.108513,0,0,1.033324,-19.481129,-27.652411)">
+        <clipPath id="_clip1">
+            <path d="M132.718,123.022L152.746,144.507L161.912,144.507L163.181,208.712L197.825,247.715L197.825,117.802L132.718,117.802L132.718,123.022Z"/>
+        </clipPath>
+        <g clip-path="url(#_clip1)">
+            <path d="M191.105,123.022L191.105,240.18L132.718,240.18L132.718,123.022L191.105,123.022ZM189.226,125.038L134.597,125.038L134.597,238.164L189.226,238.164L189.226,125.038Z" style="fill:rgb(201,193,193);fill-opacity:0.3;"/>
+        </g>
+    </g>
+</svg>

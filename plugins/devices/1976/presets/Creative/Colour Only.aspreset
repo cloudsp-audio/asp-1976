@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<AnalogPreset plugin="1976" version="1" name="Colour Only">
+  <Notes></Notes>
+  <Param id="input_level" value="20"/>
+  <Param id="output_level" value="29.5"/>
+  <Param id="attack_time" value="4"/>
+  <Param id="release_time" value="4"/>
+  <Param id="ratio_mode" value="5"/>
+  <Param id="meter_mode" value="0"/>
+  <Param id="attack_off" value="0"/>
+  <Param id="stereo_link" value="1"/>
+  <Param id="x_trim_in" value="0"/>
+  <Param id="x_trim_out" value="0"/>
+  <Param id="x_mix" value="100"/>
+  <State key="x_trim_link" value="0"/>
+</AnalogPreset>

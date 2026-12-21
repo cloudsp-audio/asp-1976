@@ -1,0 +1,15 @@
+{
+  "id": "1976",
+  "name": "ASP 1976",
+  "author": "ClouDSP",
+  "description": "FET limiting amplifier: very fast attack, four ratio buttons and an all-buttons mode.",
+  "type": "effect",
+  "tags": ["Compressor", "Limiter", "FET"],
+  "license": "agpl-3.0",
+  "url": "https://github.com/cloudsp-audio/asp-1976",
+  "version": "1.1.0",
+  "formats": ["vst3", "clap"],
+  "systems": ["win", "mac", "linux"],
+  "architectures": ["x64", "arm64"],
+  "manual": "plugins/devices/1976/manual/manual.md"
+}
