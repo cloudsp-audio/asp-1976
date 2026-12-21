@@ -13,7 +13,7 @@ DEVICE = ROOT / "plugins/devices/1976"
 BUILT = ROOT / "build/plugins/devices/1976/1976_plugin_artefacts/Release"
 NAME = "ASP 1976"
 MANUAL = DEVICE / "manual" / f"{NAME} Manual.pdf"
-VERSION = (DEVICE / "VERSION").read_text(encoding="utf-8").strip()
+VERSION = (DEVICE / "VERSION.txt").read_text(encoding="utf-8").strip()
 SYSTEM = platform.system()
 LABEL = {"Windows": "Windows-x64", "Darwin": "macOS-universal", "Linux": "Linux-x64"}[SYSTEM]
 
