@@ -2,6 +2,8 @@
 
 ![ASP 1976 plugin window](plugins/devices/1976/manual/images/plugin.png)
 
+**[Download](https://cloudsp.gumroad.com/l/1976)** · VST3 and CLAP · Windows, macOS, Linux
+
 A FET limiting amplifier, as a free audio plugin (VST3 and CLAP).
 
 - **ASP** stands for **Analog Simulation Project**: a series of plugins by ClouDSP that model
@@ -27,9 +29,13 @@ A FET limiting amplifier, as a free audio plugin (VST3 and CLAP).
 ## How it was made
 
 - The order of the stages follows the published circuit of this kind of limiter.
-- The model is built from the original hardware: its circuit and published measurements of real
-  units. How it compresses (curves, times and the marks on the knobs) was also fitted to
-  UADx 1176 FET Compressor 1.0.8, our main reference beside the hardware data.
+- **Published sources first.** We built the hardware spec from what we could find: official
+  material from the original makers, plus articles, measurements, recordings and write-ups shared
+  by audio engineers and enthusiasts.
+- **Then our main software reference.** We fitted the model against UADx 1176 FET Compressor 1.0.8, so expect
+  those two to lie close.
+- **Then side by side.** We measured it next to UADx 1176 FET Compressor 1.0.8, Relic RF-76 COMP 0.5.5 and
+  Analog Obsession FETish 6.0.0.
 - We do not claim how close it is to any particular unit. Old units also differ from each other.
 
 ## How it measures
@@ -62,10 +68,8 @@ We measured ASP 1976 in our own lab at 48 kHz, at the plugin's start values unle
 
 How to read these honestly:
 
-- The other plugins in the graphs are UADx 1176 FET Compressor 1.0.8, Relic RF-76 COMP 0.5.5 and Analog Obsession FETish 6.0.0. The graphs show plugins only, so they show how the plugins differ, not which one is closest to any real unit. Our model itself is built from the hardware's circuit and published measurements of real units, with UADx 1176 FET Compressor 1.0.8 as a main reference beside them.
-- While developing ASP we used UADx 1176 FET Compressor as our reference, so those two lying close is by design.
+- The other plugins in the graphs are UADx 1176 FET Compressor 1.0.8, Relic RF-76 COMP 0.5.5 and Analog Obsession FETish 6.0.0. The graphs show plugins only, so they show how the plugins differ, not which one is closest to any real unit.
 - UADx 1176 FET Compressor, Relic RF-76 COMP and Analog Obsession FETish are trademarks of their respective owners. They are named only to say what was measured; their owners have not endorsed or reviewed this plugin.
-- Old hardware units also differ from each other.
 - At the start values the output never clips, so the distortion graph marks where compression starts and where distortion passes 1 %.
 
 Each graph is explained in the [user manual](plugins/devices/1976/manual/manual.md#10-how-it-measures).
@@ -100,7 +104,8 @@ xattr -dr com.apple.quarantine ~/Library/Audio/Plug-Ins/CLAP/"ASP 1976.clap"
 
 A plugin you build yourself on your own Mac does not need this.
 
-## Build from source
+<details>
+<summary><b>Build from source</b> (for developers)</summary>
 
 You need:
 
@@ -182,6 +187,8 @@ Copy them into your plugin folder:
 
 Or use the script, which runs the same commands: `python scripts/build.py` (add `--tests` for the
 tests).
+
+</details>
 
 ## Contributing
 
