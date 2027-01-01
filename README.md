@@ -2,7 +2,7 @@
 
 ![ASP 1976 plugin window](plugins/devices/1976/manual/images/plugin.png)
 
-**[Download](https://cloudsp.gumroad.com/l/1976)** · VST3 and CLAP · Windows, macOS, Linux
+**[Download](https://cloudsp.gumroad.com/l/asp-1976)** · VST3 and CLAP · Windows, macOS, Linux
 
 A FET limiting amplifier, as a free audio plugin (VST3 and CLAP).
 
@@ -74,7 +74,7 @@ How to read these honestly:
 
 Each graph is explained in the [user manual](plugins/devices/1976/manual/manual.md#10-how-it-measures).
 
-Version: 1.0.0. User manual: [manual.md](plugins/devices/1976/manual/manual.md).
+Version: 1.0.1. User manual: [manual.md](plugins/devices/1976/manual/manual.md).
 
 ## Formats and platforms
 
@@ -85,7 +85,7 @@ Version: 1.0.0. User manual: [manual.md](plugins/devices/1976/manual/manual.md).
 
 ## Download
 
-Download the plugin from [Gumroad](https://cloudsp.gumroad.com/l/1976). It is free: enter 0,
+Download the plugin from [Gumroad](https://cloudsp.gumroad.com/l/asp-1976). It is free: enter 0,
 or pay what you like.
 
 The [Releases](https://github.com/cloudsp-audio/asp-1976/releases) page has the list of

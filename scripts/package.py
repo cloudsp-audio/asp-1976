@@ -31,6 +31,7 @@ Close your DAW, then copy:
   CLAP/{NAME}.clap   to   {FOLDERS[1]}
 
 You only need the format your DAW uses. Start the DAW and scan for new plugins.
+FL Studio: use the VST3 version to see the presets in FL Studio's own preset menu.
 """
 
 MAC_NOTE = f"""

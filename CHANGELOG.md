@@ -3,6 +3,12 @@
 All notable changes to this project are listed here. Versions follow
 [Semantic Versioning](https://semver.org/).
 
+## [1.0.1] - 2027-01-01
+
+- Same sound and controls as 1.0.0.
+- The manual and the install text now explain how to see the factory presets in FL Studio's own
+  preset menu: load the VST3 version, because FL Studio does not read presets from CLAP plugins.
+
 ## [1.0.0] - 2026-12-21
 
 First public version.
