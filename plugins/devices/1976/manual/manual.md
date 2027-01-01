@@ -6,6 +6,8 @@ ASP 1976 is a free compressor plugin by ClouDSP. It is a model of a classic soli
 limiting amplifier: very fast, punchy, and able to go from light peak control to complete
 destruction.
 
+**Inspired by the UREI 1176.**
+
 This manual explains every control, gives you some starting points, and answers common questions.
 You do not need to know the original hardware to use it.
 
@@ -932,6 +934,8 @@ The open-source software it uses, with each licence, is listed in the plugin und
 ASP 1976 is an independent software model. ClouDSP has no connection to any maker of the hardware
 that inspired it, and the plugin is not made, licensed or endorsed by them. The name, graphics and
 code are our own.
+
+UREI and 1176 are trademarks of their owners, named here only to say which hardware inspired this plugin.
 
 VST is a registered trademark of Steinberg Media Technologies GmbH.
 

@@ -5,6 +5,7 @@
 **[Download](https://cloudsp.gumroad.com/l/asp-1976)** · VST3 and CLAP · Windows, macOS, Linux
 
 A FET limiting amplifier, as a free audio plugin (VST3 and CLAP).
+**Inspired by the UREI 1176.**
 
 - **ASP** stands for **Analog Simulation Project**: a series of plugins by ClouDSP that model
   classic analog studio equipment.
@@ -202,8 +203,9 @@ and its licences are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ## Independence and trademarks
 
-ASP 1976 is an independent work by ClouDSP. We studied publicly available information about how
-the original hardware works, measured the output of existing software, and wrote our own model.
+ASP 1976 is an independent work by ClouDSP. "Inspired by" means only this: we studied publicly
+available information about how the original hardware works, measured the output of existing
+software, and wrote our own model.
 
 - It is not made, licensed, sponsored or endorsed by the maker of the original hardware or by any
   other company, and ClouDSP has no connection to them.
@@ -211,4 +213,5 @@ the original hardware works, measured the output of existing software, and wrote
   graphics and the name are our own.
 - It does not claim to be the original hardware or an official version of it.
 
+UREI and 1176 are trademarks of their owners, named here only to say which hardware inspired this plugin.
 VST is a registered trademark of Steinberg Media Technologies GmbH.
